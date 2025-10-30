@@ -1,0 +1,150 @@
+<Window x:Class="ModernOptimizer.AboutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="About Vera Optimizer" 
+        Height="500" 
+        Width="600"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner"
+        RenderOptions.BitmapScalingMode="HighQuality">
+
+    <Border Background="#E0121621" 
+            CornerRadius="16" 
+            BorderBrush="#40FFFFFF" 
+            BorderThickness="1">
+        <Border.Effect>
+            <DropShadowEffect Color="Black" BlurRadius="30" Opacity="0.5" ShadowDepth="0"/>
+        </Border.Effect>
+        
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Header -->
+            <Border Grid.Row="0" Background="#15FFFFFF" CornerRadius="16,16,0,0" Padding="20">
+                <StackPanel>
+                    <Image Source="pack://application:,,,/Vera.png" 
+                           Width="80" 
+                           Height="80" 
+                           Margin="0,0,0,15"
+                           HorizontalAlignment="Center"/>
+                    <TextBlock Text="VERA OPTIMIZER" 
+                               FontSize="24" 
+                               FontWeight="Bold" 
+                               Foreground="White" 
+                               HorizontalAlignment="Center"/>
+                    <TextBlock Text="Ultimate Windows Optimization Tool" 
+                               FontSize="12" 
+                               Foreground="#AAAAAA" 
+                               HorizontalAlignment="Center"
+                               Margin="0,5,0,0"/>
+                    <TextBlock Text="Version 1.2 - Advanced Edition" 
+                               FontSize="11" 
+                               Foreground="#888888" 
+                               HorizontalAlignment="Center"
+                               Margin="0,3,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Content -->
+            <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="20">
+                <StackPanel>
+                    <!-- AI Design Credit -->
+                    <Border Background="#10FFFFFF" CornerRadius="12" Padding="15" Margin="0,0,0,15">
+                        <StackPanel>
+                            <TextBlock Text="🤖 DESIGNED BY CLAUDE AI" 
+                                       FontSize="14" 
+                                       FontWeight="Bold" 
+                                       Foreground="#4FACFE"
+                                       Margin="0,0,0,10"/>
+                            <TextBlock Text="This advanced optimizer was designed and developed by Claude AI (Anthropic), featuring a modern glassmorphic interface, professional audio feedback, and intelligent system optimization algorithms."
+                                       FontSize="11"
+                                       Foreground="#CCCCCC"
+                                       TextWrapping="Wrap"
+                                       LineHeight="18"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- FR33THY Credit -->
+                    <Border Background="#10FFFFFF" CornerRadius="12" Padding="15" Margin="0,0,0,15">
+                        <StackPanel>
+                            <TextBlock Text="⚡ POWERED BY FR33THY" 
+                                       FontSize="14" 
+                                       FontWeight="Bold" 
+                                       Foreground="#FF6B3D"
+                                       Margin="0,0,0,10"/>
+                            <TextBlock Text="Optimization scripts and game configurations provided by FR33THY's Ultimate Windows Optimization Guide."
+                                       FontSize="11"
+                                       Foreground="#CCCCCC"
+                                       TextWrapping="Wrap"
+                                       LineHeight="18"
+                                       Margin="0,0,0,10"/>
+                            <TextBlock FontSize="11" Foreground="#888888" TextWrapping="Wrap">
+                                <Run Text="GitHub: "/>
+                                <Hyperlink NavigateUri="https://github.com/FR33THYFR33THY" 
+                                          Foreground="#4FACFE"
+                                          TextDecorations="None"
+                                          RequestNavigate="Hyperlink_RequestNavigate">
+                                    <Run Text="github.com/FR33THYFR33THY"/>
+                                </Hyperlink>
+                            </TextBlock>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Features -->
+                    <Border Background="#10FFFFFF" CornerRadius="12" Padding="15" Margin="0,0,0,15">
+                        <StackPanel>
+                            <TextBlock Text="✨ FEATURES" 
+                                       FontSize="14" 
+                                       FontWeight="Bold" 
+                                       Foreground="#00E676"
+                                       Margin="0,0,0,10"/>
+                            <TextBlock Text="• GTA-Style UI Audio Feedback" FontSize="11" Foreground="#CCCCCC" Margin="0,0,0,5"/>
+                            <TextBlock Text="• 100+ Professional Optimization Scripts" FontSize="11" Foreground="#CCCCCC" Margin="0,0,0,5"/>
+                            <TextBlock Text="• Game-Specific FPS Configurations" FontSize="11" Foreground="#CCCCCC" Margin="0,0,0,5"/>
+                            <TextBlock Text="• Real-Time System Monitoring" FontSize="11" Foreground="#CCCCCC" Margin="0,0,0,5"/>
+                            <TextBlock Text="• Advanced Privacy and Security Tweaks" FontSize="11" Foreground="#CCCCCC" Margin="0,0,0,5"/>
+                            <TextBlock Text="• Modern Glassmorphism Design" FontSize="11" Foreground="#CCCCCC" Margin="0,0,0,5"/>
+                            <TextBlock Text="• Hardware-Accelerated Performance" FontSize="11" Foreground="#CCCCCC" Margin="0,0,0,5"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Legal -->
+                    <Border Background="#10FFFFFF" CornerRadius="12" Padding="15">
+                        <StackPanel>
+                            <TextBlock Text="📜 LICENSE" 
+                                       FontSize="14" 
+                                       FontWeight="Bold" 
+                                       Foreground="#9D00FF"
+                                       Margin="0,0,0,10"/>
+                            <TextBlock Text="Copyright © 2025 Vera Optimizer Team"
+                                       FontSize="10"
+                                       Foreground="#888888"
+                                       Margin="0,0,0,5"/>
+                            <TextBlock Text="This software includes third-party optimization scripts licensed under their respective terms."
+                                       FontSize="10"
+                                       Foreground="#888888"
+                                       TextWrapping="Wrap"
+                                       LineHeight="16"/>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </ScrollViewer>
+
+            <!-- Footer -->
+            <Border Grid.Row="2" Background="#15FFFFFF" CornerRadius="0,0,16,16" Padding="20">
+                <Button Content="CLOSE" 
+                        Style="{StaticResource GlassButtonStyle}"
+                        HorizontalAlignment="Center"
+                        Padding="40,10"
+                        Click="Close_Click"/>
+            </Border>
+        </Grid>
+    </Border>
+</Window>

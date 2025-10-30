@@ -1,0 +1,23 @@
+# Logo Instructions
+
+## Current Logo
+The app currently uses a simple gradient circle with "M" letter.
+Located at: `Assets/logo.svg`
+
+## To Add Your Own Logo:
+
+1. **Find or create your logo** (PNG, ICO, or SVG format recommended)
+2. **Copy it to**: `c:\Users\scros\Optimizer\Assets\`
+3. **Rename it to**: `logo.png` or `logo.ico`
+4. **Update the XAML** in `MainWindow.xaml` line ~40:
+   - Find: `<Ellipse Width="32" Height="32" Fill="{StaticResource PrimaryBrush}"`
+   - Replace with: `<Image Source="/Assets/logo.png" Width="32" Height="32"/>`
+
+## Recommended Logo Specs:
+- Size: 32x32 pixels (will scale automatically)
+- Format: PNG with transparency or ICO
+- Style: Simple, clean, high contrast
+
+## Where Logo Appears:
+- Top-left corner of the app window
+- Next to "Modern Optimizer" title

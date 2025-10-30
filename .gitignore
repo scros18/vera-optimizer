@@ -1,0 +1,35 @@
+# Vera Optimizer - Full Source Code Repository
+# Exclude only build artifacts and IDE files
+
+# Build Output
+bin/
+obj/
+Build/
+Release/
+
+# IDE Files
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+
+# Backup Files
+*.backup
+*.bak
+*.old
+.gitignore.old
+
+# OS Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# Packages
+packages/
+*.nupkg
+
+# Test Files
+TestResults/
+*.trx

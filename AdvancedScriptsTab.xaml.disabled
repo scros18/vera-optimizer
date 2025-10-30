@@ -1,0 +1,206 @@
+<!-- Disabled: AdvancedScriptsTab.xaml content saved for reference -->
+
+                        <!-- Advanced Scripts Tab -->
+                        <TabItem Header="Advanced Scripts">
+                            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                <StackPanel Margin="20">
+                                    <StackPanel Margin="0,0,0,30">
+                                        <TextBlock Text="ADVANCED OPTIMIZATION SCRIPTS" 
+                                                   FontSize="28" 
+                                                   FontWeight="Bold" 
+                                                   Foreground="#EAEAEA" 
+                                                   Margin="0,0,0,5"/>
+                                        <Border Height="3" 
+                                                Width="300" 
+                                                Background="#00FFF0" 
+                                                HorizontalAlignment="Left"
+                                                CornerRadius="1.5"
+                                                Margin="0,0,0,10">
+                                            <Border.Effect>
+                                                <DropShadowEffect Color="#00FFF0" BlurRadius="12" Opacity="0.8" ShadowDepth="0"/>
+                                            </Border.Effect>
+                                        </Border>
+                                        <TextBlock Text="Professional Windows optimization toolkit integrated from the Ultimate Windows Optimization Guide" 
+                                                   FontSize="14" 
+                                                   Foreground="#AAAAAA" 
+                                                   Margin="0,5,0,0"/>
+                                    </StackPanel>
+
+                                    <!-- Script Categories -->
+
+                                    <TextBlock Text="Available Script Categories" 
+                                               FontSize="16" 
+                                               FontWeight="Bold" 
+                                               Foreground="#FFFFFF" 
+                                               Margin="0,0,0,20"/>
+
+                                    <UniformGrid Columns="2" Rows="4">
+                                        <!-- System Check Scripts -->
+                                        <Border Style="{StaticResource GlassCardStyle}" Margin="0,0,10,10" Padding="20">
+                                            <StackPanel>
+                                                <TextBlock Text="🔍 System Diagnostics" FontSize="16" FontWeight="SemiBold" Foreground="#EAEAEA" Margin="0,0,0,8"/>
+                                                <TextBlock Text="Space, RAM, GPU checks, BIOS updates, and hardware testing utilities" 
+                                                           FontSize="12" 
+                                                           Foreground="#AAAAAA" 
+                                                           TextWrapping="Wrap" 
+                                                           Margin="0,0,0,15"/>
+                                                <Button Content="Open Scripts Folder" 
+                                                        Style="{StaticResource GlassButtonStyle}" 
+                                                        HorizontalAlignment="Left" 
+                                                        Padding="20,8"
+                                                        Tag="1 Check"
+                                                        Click="OpenScriptFolder_Click"/>
+                                            </StackPanel>
+                                        </Border>
+
+                                        <!-- Windows Optimization -->
+                                        <Border Style="{StaticResource GlassCardStyle}" Margin="10,0,0,10" Padding="20">
+                                            <StackPanel>
+                                                <TextBlock Text="🪟 Windows Tweaks" FontSize="16" FontWeight="SemiBold" Foreground="#EAEAEA" Margin="0,0,0,8"/>
+                                                <TextBlock Text="Disable bloatware, optimize registry, remove Edge, Copilot, and more" 
+                                                           FontSize="12" 
+                                                           Foreground="#AAAAAA" 
+                                                           TextWrapping="Wrap" 
+                                                           Margin="0,0,0,15"/>
+                                                <Button Content="Open Scripts Folder" 
+                                                        Style="{StaticResource GlassButtonStyle}" 
+                                                        HorizontalAlignment="Left" 
+                                                        Padding="20,8"
+                                                        Tag="6 Windows"
+                                                        Click="OpenScriptFolder_Click"/>
+                                            </StackPanel>
+                                        </Border>
+
+                                        <!-- Graphics Optimization -->
+                                        <Border Style="{StaticResource GlassCardStyle}" Margin="0,10,10,10" Padding="20">
+                                            <StackPanel>
+                                                <TextBlock Text="🎮 Graphics & Gaming" FontSize="16" FontWeight="SemiBold" Foreground="#EAEAEA" Margin="0,0,0,8"/>
+                                                <TextBlock Text="AMD/Nvidia driver optimization, DirectX, MSI mode, and graphics settings" 
+                                                           FontSize="12" 
+                                                           Foreground="#AAAAAA" 
+                                                           TextWrapping="Wrap" 
+                                                           Margin="0,0,0,15"/>
+                                                <Button Content="Open Scripts Folder" 
+                                                        Style="{StaticResource GlassButtonStyle}" 
+                                                        HorizontalAlignment="Left" 
+                                                        Padding="20,8"
+                                                        Tag="5 Graphics"
+                                                        Click="OpenScriptFolder_Click"/>
+                                            </StackPanel>
+                                        </Border>
+
+                                        <!-- Advanced Tweaks -->
+                                        <Border Style="{StaticResource GlassCardStyle}" Margin="10,10,0,10" Padding="20">
+                                            <StackPanel>
+                                                <TextBlock Text="⚡ Advanced Tweaks" FontSize="16" FontWeight="SemiBold" Foreground="#EAEAEA" Margin="0,0,0,8"/>
+                                                <TextBlock Text="Network optimization, P0 state, ULPS, MPO, and expert-level configurations" 
+                                                           FontSize="12" 
+                                                           Foreground="#AAAAAA" 
+                                                           TextWrapping="Wrap" 
+                                                           Margin="0,0,0,15"/>
+                                                <Button Content="Open Scripts Folder" 
+                                                        Style="{StaticResource GlassButtonStyle}" 
+                                                        HorizontalAlignment="Left" 
+                                                        Padding="20,8"
+                                                        Tag="8 Advanced"
+                                                        Click="OpenScriptFolder_Click"/>
+                                            </StackPanel>
+                                        </Border>
+
+                                        <!-- Hardware Optimization -->
+                                        <Border Style="{StaticResource GlassCardStyle}" Margin="0,10,10,0" Padding="20">
+                                            <StackPanel>
+                                                <TextBlock Text="🖱️ Hardware Tweaks" FontSize="16" FontWeight="SemiBold" Foreground="#EAEAEA" Margin="0,0,0,8"/>
+                                                <TextBlock Text="Mouse optimization, controller overclocking, monitor settings" 
+                                                           FontSize="12" 
+                                                           Foreground="#AAAAAA" 
+                                                           TextWrapping="Wrap" 
+                                                           Margin="0,0,0,15"/>
+                                                <Button Content="Open Scripts Folder" 
+                                                        Style="{StaticResource GlassButtonStyle}" 
+                                                        HorizontalAlignment="Left" 
+                                                        Padding="20,8"
+                                                        Tag="7 Hardware"
+                                                        Click="OpenScriptFolder_Click"/>
+                                            </StackPanel>
+                                        </Border>
+
+                                        <!-- Setup & Installers -->
+                                        <Border Style="{StaticResource GlassCardStyle}" Margin="10,10,0,0" Padding="20">
+                                            <StackPanel>
+                                                <TextBlock Text="📦 Setup & Apps" FontSize="16" FontWeight="SemiBold" Foreground="#EAEAEA" Margin="0,0,0,8"/>
+                                                <TextBlock Text="Essential installers, background apps management, and activation tools" 
+                                                           FontSize="12" 
+                                                           Foreground="#AAAAAA" 
+                                                           TextWrapping="Wrap" 
+                                                           Margin="0,0,0,15"/>
+                                                <Button Content="Open Scripts Folder" 
+                                                        Style="{StaticResource GlassButtonStyle}" 
+                                                        HorizontalAlignment="Left" 
+                                                        Padding="20,8"
+                                                        Tag="4 Installers"
+                                                        Click="OpenScriptFolder_Click"/>
+                                            </StackPanel>
+                                        </Border>
+
+                                        <!-- Windows Refresh -->
+                                        <Border Style="{StaticResource GlassCardStyle}" Margin="0,0,10,0" Padding="20">
+                                            <StackPanel>
+                                                <TextBlock Text="🔄 System Refresh" FontSize="16" FontWeight="SemiBold" Foreground="#EAEAEA" Margin="0,0,0,8"/>
+                                                <TextBlock Text="Reinstall Windows, auto-unattend setup, network drivers, and BIOS tools" 
+                                                           FontSize="12" 
+                                                           Foreground="#AAAAAA" 
+                                                           TextWrapping="Wrap" 
+                                                           Margin="0,0,0,15"/>
+                                                <Button Content="Open Scripts Folder" 
+                                                        Style="{StaticResource GlassButtonStyle}" 
+                                                        HorizontalAlignment="Left" 
+                                                        Padding="20,8"
+                                                        Tag="2 Refresh"
+                                                        Click="OpenScriptFolder_Click"/>
+                                            </StackPanel>
+                                        </Border>
+
+                                        <!-- Windows Setup -->
+                                        <Border Style="{StaticResource GlassCardStyle}" Margin="10,10,0,0" Padding="20">
+                                            <StackPanel>
+                                                <TextBlock Text="⚙️ Initial Setup" FontSize="16" FontWeight="SemiBold" Foreground="#EAEAEA" Margin="0,0,0,8"/>
+                                                <TextBlock Text="Windows activation, background apps, and Edge update management" 
+                                                           FontSize="12" 
+                                                           Foreground="#AAAAAA" 
+                                                           TextWrapping="Wrap" 
+                                                           Margin="0,0,0,15"/>
+                                                <Button Content="Open Scripts Folder" 
+                                                        Style="{StaticResource GlassButtonStyle}" 
+                                                        HorizontalAlignment="Left" 
+                                                        Padding="20,8"
+                                                        Tag="3 Setup"
+                                                        Click="OpenScriptFolder_Click"/>
+                                            </StackPanel>
+                                        </Border>
+                                    </UniformGrid>
+
+                                        <!-- Warning Notice -->
+                                        <Border Background="#15FFBD2E" 
+                                                BorderBrush="#FFBD2E" 
+                                                BorderThickness="2" 
+                                                CornerRadius="12" 
+                                                Padding="20" 
+                                                Margin="0,30,0,0">
+                                            <StackPanel>
+                                                <TextBlock Text="⚠️ Important Notice" 
+                                                           FontSize="16" 
+                                                           FontWeight="Bold" 
+                                                           Foreground="#FFBD2E" 
+                                                           Margin="0,0,0,10"/>
+                                                <TextBlock TextWrapping="Wrap" 
+                                                           Foreground="#FFFFFF" 
+                                                           FontSize="13" 
+                                                           LineHeight="20">
+                                                    These are advanced PowerShell scripts that modify system settings. Always create a system restore point before running any scripts. Run scripts individually and review their content first. Some scripts require administrator privileges and may need a system restart.
+                                                </TextBlock>
+                                            </StackPanel>
+                                        </Border>
+                                    </StackPanel>
+                                </ScrollViewer>
+                            </TabItem>
